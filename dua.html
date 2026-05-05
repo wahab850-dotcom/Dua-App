@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dua App</title>
+
+</head>
+<body>
+  
+  <style>
+    body {
+      font-family: "Tahoma", Arial, sans-serif;
+      background: #f4f6f8;
+      text-align: center;
+      padding: 50px;
+      direction: rtl;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .dua-ar {
+      font-size: 24px;
+      margin-bottom: 15px;
+      color: #222;
+    }
+   
+    
+    button {
+      padding: 40px 40px;
+      font-size: 20px;
+      border: none;
+      border-radius: 16px;
+      background-color: #2e7d32;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div id="dua-ar" class="dua-ar">
+      اضغط على الزر لعرض دعاء
+    </div>
+    
+    <button onclick="newDua()">Click for New Dua</button>
+  </div>
+
+  <script>
+    const duas = [
+      {
+        ar: "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ",
+        
+      },
+      {
+        ar: "رَبِّ زِدْنِي عِلْمًا",
+       
+      },
+      {
+        ar: "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ",
+       
+      },
+      {
+        ar: "رَبِّ يَسِّرْ وَلَا تُعَسِّرْ",
+      
+      },
+      {
+        ar: "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي",
+       
+      }
+    ];
+
+    function newDua() {
+      const randomIndex = Math.floor(Math.random() * duas.length);
+      document.getElementById("dua-ar").innerText = duas[randomIndex].ar;
+    
+    }
+  </script>
+
+</body>
+</html>
+</body>
+</html>
